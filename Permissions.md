@@ -1,4 +1,3 @@
-# Permissions
 Here you can find sublists with all permissions for Bungeecord Report.
 
 ***
